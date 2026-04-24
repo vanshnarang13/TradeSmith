@@ -4,4 +4,15 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "openai-agents",
+    "openai",
+    "mcp",
+    "gradio",
+    "polygon-api-client",
+    "pydantic",
+    "pandas",
+    "plotly",
+    "requests",
+    "python-dotenv",
+]

@@ -1,6 +1,6 @@
 # TradeSmith
 
-An AI-powered autonomous trading platform where four agents — modeled after Warren Buffett, George Soros, Ray Dalio, and Cathie Wood — research the market and execute trades independently using real-time stock data.
+An AI-powered autonomous trading platform where four agents modeled after Warren Buffett, George Soros, Ray Dalio, and Cathie Wood research the market and execute trades independently using real-time stock data.
 
 Each agent runs its own investment strategy, manages a simulated $10,000 portfolio, and logs every decision. A live Gradio dashboard lets you watch portfolio values, holdings, and trade history update in real time.
 
